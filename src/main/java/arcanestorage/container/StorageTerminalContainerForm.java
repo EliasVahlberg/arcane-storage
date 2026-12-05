@@ -1019,7 +1019,7 @@ public class StorageTerminalContainerForm<T extends StorageTerminalContainer> ex
     */
    private static String sourceLabel(Tech tech) {
       return ItemRegistry.getItemID(tech.itemStringID) == -1
-            ? tech.displayName.translate()
+            ? tech.getDisplayName().translate()
             : ItemRegistry.getLocalization(tech.itemStringID).translate();
    }
 
