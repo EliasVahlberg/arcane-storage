@@ -85,6 +85,10 @@ and it comes from `CHANGELOG.md` so the two cannot drift.
 
 ---
 
+[h3]1.3.1[/h3]
+
+[b]Necesse 1.4.0 compatibility.[/b] Targets the game's Worlds Refined update. No behaviour changes of its own. Build Menu support was tested with Build Menu 1.6.8. Necesse's own network handshake refuses a client on a different version than the server, independent of any mod, so play across a mismatched pair still is not possible -- keep the server and every client on the same game version, and on the same version of this mod.
+
 [h3]1.3.0[/h3]
 
 [b]A settler's "craft until N" order now counts stock kept in Storage Units inside the settlement.[/b] Before this, an order was compared only against what the settlement's assigned storage held -- so a chest with an export bus beside it sent every result straight into a unit, the count never rose, and the order crafted forever. Anything in a Storage Unit standing inside the settlement now counts toward the number, and it is a ceiling: an order stops when the settlement has N of the item, wherever those N are kept. Ingredients are unchanged, because settlers cannot take items out of a unit and counting them there would leave jobs unfinished. settlerOrderCountsUnits in the mod's config file turns it off, and off counts exactly what the game counts on its own.

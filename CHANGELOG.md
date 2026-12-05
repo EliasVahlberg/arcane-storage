@@ -5,6 +5,15 @@ the GitHub release notes are both taken from here, so they cannot disagree.
 
 Dates are release dates. Anything still unreleased sits under Unreleased until it ships.
 
+## 1.3.1
+
+**Necesse 1.4.0 compatibility.** Targets the game's Worlds Refined update. No behaviour changes of its
+own. Build Menu support was tested with Build Menu 1.6.8.
+
+Necesse's own network handshake refuses a client on a different version than the server, independent of
+any mod, so play across a mismatched pair still is not possible -- keep the server and every client on
+the same game version, and on the same version of this mod.
+
 ## 1.3.0
 
 **A settler's "craft until N" order now counts stock kept in Storage Units inside the settlement.** Before this, an
